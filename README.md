@@ -8,7 +8,7 @@ Sistema web completo para controle de **Ordens de Serviço (OS)**, manutenção 
 
 ## Demonstração Online
 
-* **Link da Demo:** `https://sistema-os-demo.vercel.app/pages/login` *(atualizar após deploy na Vercel)*
+* **Link da Demo:** `https://sistema-os.phfreitas.dev/`
 * **Acesso rápido:** Na tela de login, utilize os botões de **Modo Demonstração** para entrar como **Administrador**, **Manutentor**, **Líder** ou **Almoxarifado** sem precisar de senha.
 
 ---
